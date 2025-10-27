@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sum Calculator</title>
+    <script>
+        function calculateSum() {
+            var a = parseInt(document.getElementById("num1").value);
+            var b = parseInt(document.getElementById("num2").value);
+            var result = a + b;
+            document.getElementById("result").innerText = "Sum = " + result;
+        }
+    </script>
+</head>
+<body>
+    <h2>Sum Calculator</h2>
+    <input id="num1" type="text" placeholder="Enter first number">
+    <input id="num2" type="text" placeholder="Enter second number">
+    <button id="calcBtn" onclick="calculateSum()">Calculate</button>
+    <p id="result"></p>
+</body>
+</html>
